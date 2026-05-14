@@ -1,0 +1,13 @@
+{
+  "name": "tennis-taipei-helper",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check:rainbow": "node scripts/rainbow-tennis-booking.mjs --check",
+    "reserve:rainbow": "node scripts/rainbow-tennis-booking.mjs --reserve"
+  },
+  "dependencies": {
+    "playwright": "^1.52.0"
+  }
+}
